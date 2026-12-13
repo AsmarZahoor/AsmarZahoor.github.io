@@ -186,3 +186,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .case-meta span{border-color:#bbb;color:#333}
   footer{background:#fff;color:#333}
 }
+
+
+/* ---------- PHOTOS / IN PERSON ---------- */
+.photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.photo-card{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.photo-card img{display:block;width:100%;height:300px;object-fit:cover;object-position:center 25%;transition:transform .35s ease}
+.photo-card:hover img{transform:scale(1.03)}
+.photo-cap{padding:13px 15px 15px}
+.photo-cap b{display:block;font-size:13px;color:var(--navy)}
+.photo-cap span{font-size:11.5px;color:var(--muted)}
+.venture-photo{width:100%;height:190px;object-fit:cover;object-position:center 22%;border-radius:12px;margin-bottom:18px;border:1px solid var(--line)}
+@media (max-width:880px){
+  .photo-grid{grid-template-columns:repeat(2,1fr)}
+  .photo-card img{height:240px}
+  .venture-photo{height:170px}
+}
+@media (max-width:520px){
+  .photo-grid{grid-template-columns:1fr}
+  .photo-card img{height:260px}
+}
